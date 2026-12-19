@@ -97,7 +97,7 @@
       <tr>
         <td align="center">🥇<br/><b>교육부장관상</b><br/><sub>대상</sub></td>
         <td>
-          <b>첫 눈</b><br/>
+          <a href="https://github.com/wannagola/Capstone-2025-team-12"><b>첫 눈</b></a><br/>
           <sub>인공지능 기술을 활용한 디지털 약자 금융 활동 지원 서비스</sub>
         </td>
         <td>
@@ -108,7 +108,7 @@
       <tr>
         <td align="center">🥈<br/><b>우수상</b><br/><sub>2위</sub></td>
         <td>
-          <b>이게 머니</b><br/>
+          <a href="https://github.com/wannagola/egemoney_financial-quiz-app"><b>이게 머니</b></a><br/>
           <sub>쉽고 정확하게, 나만의 경제 교과서</sub>
         </td>
         <td>
