@@ -140,7 +140,3 @@
     <img src="https://img.shields.io/badge/Tistory-000000?style=for-the-badge&logo=tistory&logoColor=white" />
   </a>
 </div>
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1e3a5f,100:0f172a&height=6" width="100%" />
