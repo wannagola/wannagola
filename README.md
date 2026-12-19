@@ -34,15 +34,6 @@
                 </td>
             </tr>
             <tr>
-                <td align="center"><b>AI</b></td>
-                <td>
-                    <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white">
-                    <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white">
-                    <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black">
-                    <img src="https://img.shields.io/badge/MCP-000000?style=flat-square&logo=modelcontextprotocol&logoColor=white">
-                </td>
-            </tr>
-            <tr>
                 <td align="center"><b>Infra</b></td>
                 <td>
                     <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=Docker&logoColor=white">
