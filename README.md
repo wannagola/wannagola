@@ -78,7 +78,7 @@
       <tr>
         <td align="center" nowrap>🏅<br/><b>최우수상</b></td>
         <td nowrap>
-          <a href="https://github.com/vamos-team/telescope"><b>TELESCOPE</b></a><br/>
+          <h3><a href="https://github.com/vamos-team/telescope">TELESCOPE</a></h3>
           <sub>재무 분석 협업을 위한<br/>캔버스형 AI 플랫폼</sub>
         </td>
         <td nowrap>2026 SKALA<br/>우수 팀 프로젝트</td>
@@ -87,7 +87,7 @@
       <tr>
         <td align="center" nowrap>🥇<br/><b>교육부장관상</b><br/><sub>대상</sub></td>
         <td nowrap>
-          <a href="https://github.com/wannagola/Capstone-2025-team-12"><b>첫 눈</b></a><br/>
+          <h3><a href="https://github.com/wannagola/Capstone-2025-team-12">첫 눈</a></h3>
           <sub>인공지능 기술을 활용한<br/>디지털 약자 금융 활동 지원 서비스</sub>
         </td>
         <td nowrap>2025 RISE 사업 참여<br/>대학(원)생 우수사례 경진대회</td>
@@ -96,7 +96,7 @@
       <tr>
         <td align="center" nowrap>🥈<br/><b>우수상</b><br/><sub>2위</sub></td>
         <td nowrap>
-          <a href="https://github.com/wannagola/egemoney_financial-quiz-app"><b>이게 머니</b></a><br/>
+          <h3><a href="https://github.com/wannagola/egemoney_financial-quiz-app">이게 머니</a></h3>
           <sub>쉽고 정확하게,<br/>나만의 경제 교과서</sub>
         </td>
         <td nowrap>카카오테크캠퍼스<br/>아이디어톤</td>
@@ -105,7 +105,7 @@
       <tr>
         <td align="center" nowrap>🥉<br/><b>장려상</b><br/><sub>3위</sub></td>
         <td nowrap>
-          <b>인공지능, 민주주의에<br/>어떤 악영향을 미치는가</b><br/>
+          <h3>인공지능, 민주주의에<br/>어떤 악영향을 미치는가</h3>
           <sub>여론 조작 가능성을 중심으로</sub>
         </td>
         <td nowrap>제5회 인공지능인문학<br/>대학생 학술논문 경연대회</td>
