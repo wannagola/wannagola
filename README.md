@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b77ad,100:5fc9f8&height=200&section=header&text=wannagola&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%C2%B7%20Designer&descAlignY=60&descSize=18&animation=fadeIn" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,100:1e3a5f&height=130&text=wannagola&fontSize=44&fontColor=e2e8f0&fontAlignY=45&desc=Full-Stack%20Developer%20%C2%B7%20Designer&descSize=15&descAlignY=72" width="100%" />
 </div>
 
 <br/>
@@ -143,4 +143,4 @@
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5fc9f8,100:0b77ad&height=100&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1e3a5f,100:0f172a&height=6" width="100%" />
